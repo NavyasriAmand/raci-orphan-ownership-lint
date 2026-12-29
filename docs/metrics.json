@@ -1,0 +1,22 @@
+{
+  "tests_total": 19,
+  "coverage_line_pct": 100.0,
+  "covered_statements": 189,
+  "total_statements": 189,
+  "total_deliverables": 24,
+  "total_stakeholders": 16,
+  "naive_nonempty_rows_pct": 100.0,
+  "structurally_valid_rows_pct": 62.5,
+  "hidden_invalid_rows_pct": 37.5,
+  "blocking_count": 9,
+  "warning_count": 3,
+  "max_accountable_share_pct": 50.0,
+  "program_top_orphaned_deliverables": 10,
+  "program_top_impacted_share_pct": 41.7,
+  "balanced_top_orphaned_deliverables": 2,
+  "balanced_top_impacted_share_pct": 25.0,
+  "ws8_deliverables": 48,
+  "ws8_unmanaged_blocking": 5,
+  "ws8_unmanaged_top_share_pct": 41.7,
+  "ws8_gated_top_share_pct": 12.5
+}
