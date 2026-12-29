@@ -1,0 +1,77 @@
+{
+  "experiment": "exp3_program_scale_drift_sweep",
+  "workstream_min": 3,
+  "workstream_max": 8,
+  "ws8_deliverables": 48,
+  "ws8_unmanaged_blocking": 5,
+  "ws8_unmanaged_top_share_pct": 41.7,
+  "ws8_gated_top_share_pct": 12.5,
+  "sweep": [
+    {
+      "workstreams": 3,
+      "deliverables": 18,
+      "unmanaged_blocking": 2,
+      "unmanaged_warnings": 5,
+      "unmanaged_valid_rows_pct": 88.9,
+      "unmanaged_top_share_pct": 55.6,
+      "gated_blocking": 0,
+      "gated_valid_rows_pct": 100.0,
+      "gated_top_share_pct": 33.3
+    },
+    {
+      "workstreams": 4,
+      "deliverables": 24,
+      "unmanaged_blocking": 3,
+      "unmanaged_warnings": 7,
+      "unmanaged_valid_rows_pct": 87.5,
+      "unmanaged_top_share_pct": 50.0,
+      "gated_blocking": 0,
+      "gated_valid_rows_pct": 100.0,
+      "gated_top_share_pct": 25.0
+    },
+    {
+      "workstreams": 5,
+      "deliverables": 30,
+      "unmanaged_blocking": 3,
+      "unmanaged_warnings": 8,
+      "unmanaged_valid_rows_pct": 90.0,
+      "unmanaged_top_share_pct": 46.7,
+      "gated_blocking": 0,
+      "gated_valid_rows_pct": 100.0,
+      "gated_top_share_pct": 20.0
+    },
+    {
+      "workstreams": 6,
+      "deliverables": 36,
+      "unmanaged_blocking": 4,
+      "unmanaged_warnings": 10,
+      "unmanaged_valid_rows_pct": 88.9,
+      "unmanaged_top_share_pct": 44.4,
+      "gated_blocking": 0,
+      "gated_valid_rows_pct": 100.0,
+      "gated_top_share_pct": 16.7
+    },
+    {
+      "workstreams": 7,
+      "deliverables": 42,
+      "unmanaged_blocking": 4,
+      "unmanaged_warnings": 11,
+      "unmanaged_valid_rows_pct": 90.5,
+      "unmanaged_top_share_pct": 42.9,
+      "gated_blocking": 0,
+      "gated_valid_rows_pct": 100.0,
+      "gated_top_share_pct": 14.3
+    },
+    {
+      "workstreams": 8,
+      "deliverables": 48,
+      "unmanaged_blocking": 5,
+      "unmanaged_warnings": 13,
+      "unmanaged_valid_rows_pct": 89.6,
+      "unmanaged_top_share_pct": 41.7,
+      "gated_blocking": 0,
+      "gated_valid_rows_pct": 100.0,
+      "gated_top_share_pct": 12.5
+    }
+  ]
+}

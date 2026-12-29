@@ -1,0 +1,52 @@
+{
+  "experiment": "exp2_bus_factor_departure_shock",
+  "program_top_person_id": "dir_plat",
+  "program_top_orphaned_deliverables": 10,
+  "program_top_impacted_share_pct": 41.7,
+  "program_top_accountable_orphaned": 10,
+  "balanced_top_person_id": "dir_ai",
+  "balanced_top_orphaned_deliverables": 2,
+  "balanced_top_impacted_share_pct": 25.0,
+  "top_five_program_shocks": [
+    {
+      "person_id": "dir_plat",
+      "name": "Marcus Vance",
+      "accountable_orphaned": 10,
+      "responsible_orphaned": 0,
+      "total_deliverables_impacted": 10,
+      "impacted_share_pct": 41.7
+    },
+    {
+      "person_id": "ops_lead",
+      "name": "Chloe Bennett",
+      "accountable_orphaned": 1,
+      "responsible_orphaned": 4,
+      "total_deliverables_impacted": 5,
+      "impacted_share_pct": 20.8
+    },
+    {
+      "person_id": "eng_a",
+      "name": "Liam O'Connor",
+      "accountable_orphaned": 0,
+      "responsible_orphaned": 5,
+      "total_deliverables_impacted": 5,
+      "impacted_share_pct": 20.8
+    },
+    {
+      "person_id": "eng_b",
+      "name": "Ananya Rao",
+      "accountable_orphaned": 0,
+      "responsible_orphaned": 5,
+      "total_deliverables_impacted": 5,
+      "impacted_share_pct": 20.8
+    },
+    {
+      "person_id": "eng_c",
+      "name": "Noah Brooks",
+      "accountable_orphaned": 0,
+      "responsible_orphaned": 3,
+      "total_deliverables_impacted": 3,
+      "impacted_share_pct": 12.5
+    }
+  ]
+}

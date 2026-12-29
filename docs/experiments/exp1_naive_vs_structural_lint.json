@@ -1,0 +1,23 @@
+{
+  "experiment": "exp1_naive_vs_structural_lint",
+  "program_name": "Enterprise AI Platform Launch",
+  "total_deliverables": 24,
+  "total_stakeholders": 16,
+  "naive_nonempty_rows_pct": 100.0,
+  "structurally_valid_rows_pct": 62.5,
+  "hidden_invalid_rows_pct": 37.5,
+  "blocking_count": 9,
+  "warning_count": 3,
+  "max_accountable_share_pct": 50.0,
+  "top_bottleneck_id": "dir_plat",
+  "finding_counts_by_code": {
+    "BROKEN_ESCALATION": 1,
+    "CIRCULAR_ESCALATION": 2,
+    "INACTIVE_OWNER": 2,
+    "MISSING_SECURITY_CONSULTED": 2,
+    "MULTI_ACCOUNTABLE": 2,
+    "NO_ACCOUNTABLE": 1,
+    "NO_RESPONSIBLE": 1,
+    "SINGLE_POINT_OVERLOAD": 1
+  }
+}
