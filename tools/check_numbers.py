@@ -14,7 +14,10 @@ def main() -> int:
 
     expected_patterns: dict[str, list[str]] = {
         "tests_total": [f"{metrics['tests_total']} tests", f"{metrics['tests_total']} property"],
-        "coverage_line_pct": [f"{metrics['coverage_line_pct']:.2f}%", f"{metrics['coverage_line_pct']}%"],
+        "coverage_line_pct": [
+            f"{metrics['coverage_line_pct']:.2f}%",
+            f"{metrics['coverage_line_pct']}%",
+        ],
         "covered_statements": [f"{metrics['covered_statements']}/{metrics['total_statements']}"],
         "total_statements": [f"{metrics['covered_statements']}/{metrics['total_statements']}"],
         "total_deliverables": [f"{metrics['total_deliverables']} deliverables"],

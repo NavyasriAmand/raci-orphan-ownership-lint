@@ -1,0 +1,81 @@
+:root {
+  --ink: #4A1E21;
+  --muted: #6E3538;
+  --accent: #9D3F42;
+  --peach: #E7A98F;
+  --blush: #F2CEC0;
+  --paper: #F8F1E8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(rgba(248, 241, 232, 0.78), rgba(248, 241, 232, 0.88)),
+    url("bg-white-peach.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  line-height: 1.65;
+}
+main { max-width: 1020px; margin: 0 auto; padding: 48px 24px 72px; }
+header.hero {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(157, 63, 66, 0.22);
+  border-left: 6px solid var(--accent);
+  border-radius: 16px;
+  padding: 36px 40px;
+  backdrop-filter: blur(8px);
+  margin-bottom: 32px;
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+h1 { font-family: Georgia, serif; font-size: 2.35rem; margin: 0 0 12px; }
+.lead { font-size: 1.08rem; color: var(--muted); margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn {
+  display: inline-block; padding: 10px 18px; border-radius: 8px;
+  text-decoration: none; font-weight: 600; font-size: 0.92rem;
+}
+.btn-primary { background: var(--accent); color: #FFFFFF; }
+.btn-secondary { background: var(--blush); color: var(--ink); }
+.grid {
+  display: grid; gap: 16px; margin-bottom: 32px;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+.card {
+  background: rgba(255, 255, 255, 0.90);
+  border: 1px solid rgba(231, 169, 143, 0.65);
+  border-radius: 12px; padding: 20px;
+}
+.metric-label {
+  font-size: 0.82rem; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--muted);
+}
+.metric-value {
+  font-family: Georgia, serif; font-size: 1.85rem;
+  font-weight: 700; color: var(--accent); margin: 4px 0;
+}
+section.panel {
+  background: rgba(255, 255, 255, 0.90);
+  border: 1px solid rgba(157, 63, 66, 0.16);
+  border-radius: 14px; padding: 28px 32px; margin-bottom: 28px;
+}
+h2 { font-family: Georgia, serif; font-size: 1.45rem; margin-top: 0; }
+img.evidence {
+  width: 100%; border-radius: 10px;
+  border: 1px solid rgba(157, 63, 66, 0.18);
+}
+pre {
+  background: #3B1A1D; color: #F8F1E8; padding: 16px 20px;
+  border-radius: 10px; overflow-x: auto; font-size: 0.88rem;
+}
+footer { text-align: center; color: var(--muted); font-size: 0.86rem; }

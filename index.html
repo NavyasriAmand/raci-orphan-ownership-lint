@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>raci-orphan-ownership-lint | Program Governance Linter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">Technical Program Governance</p>
+      <h1>raci-orphan-ownership-lint</h1>
+      <p class="lead">
+        Deterministic RACI matrix validator, escalation-graph cycle tracer, and
+        single-stakeholder departure shock simulator built in zero-dependency Python.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/NavyasriAmand/raci-orphan-ownership-lint">View Repository</a>
+        <a class="btn btn-secondary" href="https://github.com/NavyasriAmand/raci-orphan-ownership-lint/blob/main/docs/metrics.json">Verified Receipts JSON</a>
+      </div>
+    </header>
+    <div class="grid">
+      <div class="card">
+        <div class="metric-label">Naive vs Valid Rows</div>
+        <div class="metric-value">100.0% -&gt; 62.5%</div>
+        <div>37.5% hidden structural defects</div>
+      </div>
+      <div class="card">
+        <div class="metric-label">Blocking Defects</div>
+        <div class="metric-value">9 errors</div>
+        <div>Plus 3 governance warnings</div>
+      </div>
+      <div class="card">
+        <div class="metric-label">Peak Departure Shock</div>
+        <div class="metric-value">10 deliverables</div>
+        <div>41.7% orphaned by one departure</div>
+      </div>
+      <div class="card">
+        <div class="metric-label">Verified Coverage</div>
+        <div class="metric-value">100.00%</div>
+        <div>19 property-named tests</div>
+      </div>
+    </div>
+    <section class="panel">
+      <h2>Verified Governance Evidence</h2>
+      <img class="evidence" src="docs/evidence/raci_lint_overview.png"
+           alt="RACI Lint Evidence Chart" />
+    </section>
+    <section class="panel">
+      <h2>Architecture Pipeline</h2>
+      <img class="evidence" src="docs/architecture.svg"
+           alt="RACI Linter Architecture" />
+    </section>
+    <section class="panel">
+      <h2>Reproduce Locally</h2>
+      <pre>make verify
+PYTHONPATH=src python3 -m raci_orphan_ownership_lint.cli --json --allow-faults</pre>
+    </section>
+    <footer>Built by Navyasri Amand &middot; Zero-dependency Python 3.11-3.13</footer>
+  </main>
+</body>
+</html>
