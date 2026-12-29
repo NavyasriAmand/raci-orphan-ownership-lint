@@ -116,7 +116,10 @@ def lint_raci_matrix(
                 accountable_ids.append(pid)
             if RaciRole.RESPONSIBLE in roles:
                 responsible_ids.append(pid)
-            if RaciRole.CONSULTED in roles and person.active:
+            if person.active and any(
+                role in roles
+                for role in (RaciRole.ACCOUNTABLE, RaciRole.RESPONSIBLE, RaciRole.CONSULTED)
+            ):
                 consulted_functions.add(person.function.lower())
 
         if len(accountable_ids) == 0:
